@@ -1,0 +1,12 @@
+# Segredos e chaves (nunca enviar para o GitHub)
+.env
+.env.*
+.dev.vars
+
+# Dependências e arquivos locais do Cloudflare
+node_modules/
+.wrangler/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
